@@ -150,7 +150,7 @@ Portfolio: <a href="https://nikhil-gupta.vercel.app/">nikhil-gupta.vercel.app</a
 
 <div align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
-    <img src="github-metrics-light.svg" alt="GitHub metrics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://denimworld12-github-metrics.vercel.app/github-metrics-dark.svg">
+    <img src="https://denimworld12-github-metrics.vercel.app/github-metrics-light.svg" alt="GitHub metrics" />
   </picture>
 </div>
